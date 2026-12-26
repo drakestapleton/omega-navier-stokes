@@ -35,4 +35,4 @@ for f in paper/*.omp; do omega-inspector verify-capsule "$f" --json; done
 
 ## License & Author
 - **Author:** M. Drake Stapleton (ORCID [0009-0002-6890-7111](https://orcid.org/0009-0002-6890-7111))
-- **License:** `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **License:** MIT License (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
