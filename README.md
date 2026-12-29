@@ -7,7 +7,7 @@ Standalone Pure Seeded Omega (OM-2) + Lean 4 verification suite attacking 3D Nav
 
 > **Honest Scope:** All open conjectures remain explicitly open unless unconditionally proved. Every claim in this repository is scoped strictly to the formally verified Lean 4 theorems, pure seeded `OM-2` witnesses, and hardware/audit receipts archived here.
 
-This repository is a dedicated standalone mirror of the **3D Navier–Stokes — Dyadic BKM, Biot–Savart & High-Shell Blowup Certificates** track from [`omega-principia`](https://interplane.io/drakestapleton/omega-principia), preserving canonical Owl Library of Liberty numbering while making every paper, Lean proof, pure-`.om` source, and receipt directly browsable.
+This repository is a dedicated standalone mirror of the **3D Navier–Stokes — Dyadic BKM, Biot–Savart & High-Shell Blowup Certificates** track from [`omega-principia`](https://github.com/drakestapleton/omega-principia), preserving canonical Owl Library of Liberty numbering while making every paper, Lean proof, pure-`.om` source, and receipt directly browsable.
 
 ## Track Summary
 - **3-Node `OMSC01` Capsules (`.omp`):** 3
